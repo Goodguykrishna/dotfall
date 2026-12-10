@@ -1,0 +1,22 @@
+{
+  "name": "Willow Lake",
+  "regions": {
+    "1": "Willow Shore",
+    "2": "Hollow Wood",
+    "3": "Pine Rise",
+    "4": "Stone Circle",
+    "5": "Old Orchard",
+    "6": "Mist Cove",
+    "7": "Reed Marsh",
+    "8": "Lantern Isle",
+    "9": "Emberhold"
+  },
+  "size_m": [
+    500,
+    500
+  ],
+  "spawn_m": [
+    246.0,
+    463.0
+  ]
+}

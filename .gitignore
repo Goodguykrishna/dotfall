@@ -1,0 +1,5 @@
+# Godot cache (rebuilt on open)
+.godot/
+*.import.tmp
+# macOS
+.DS_Store

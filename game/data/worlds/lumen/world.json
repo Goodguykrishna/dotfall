@@ -1,0 +1,126 @@
+{
+  "landmarks": [
+    {
+      "name": "Lantern Isle",
+      "x": 5350,
+      "y": 1950
+    },
+    {
+      "name": "Frostpeak Pass",
+      "x": 3150,
+      "y": 300
+    },
+    {
+      "name": "Obsidian Mine",
+      "x": 1300,
+      "y": 1600
+    },
+    {
+      "name": "Old Kingdom Castle",
+      "x": 1000,
+      "y": 2800
+    },
+    {
+      "name": "Stone Circle",
+      "x": 2050,
+      "y": 2650
+    },
+    {
+      "name": "Ancient Citadel",
+      "x": 1100,
+      "y": 4600
+    },
+    {
+      "name": "Elder Grove",
+      "x": 4600,
+      "y": 7000
+    },
+    {
+      "name": "Hollow Barrow",
+      "x": 7300,
+      "y": 7400
+    },
+    {
+      "name": "Misty Falls",
+      "x": 5480,
+      "y": 5560
+    }
+  ],
+  "m_per_px": 2.0,
+  "name": "The Lantern Vale",
+  "region_levels": {
+    "1": [
+      1,
+      10
+    ],
+    "2": [
+      30,
+      40
+    ],
+    "3": [
+      20,
+      30
+    ],
+    "4": [
+      10,
+      20
+    ],
+    "5": [
+      40,
+      50
+    ],
+    "6": [
+      50,
+      60
+    ],
+    "7": [
+      60,
+      70
+    ],
+    "8": [
+      70,
+      80
+    ]
+  },
+  "regions": {
+    "1": "Emberhold",
+    "2": "Willow Lake",
+    "3": "Whispering Woods",
+    "4": "Greenvale",
+    "5": "Old Kingdom",
+    "6": "Ashen Ridge",
+    "7": "Sunken Marsh",
+    "8": "Southern Wilds"
+  },
+  "seed": 1722341,
+  "size_m": [
+    8000.0,
+    8000.0
+  ],
+  "spawn_m": [
+    4200.0,
+    4261.0
+  ],
+  "towns": [
+    {
+      "name": "Emberhold",
+      "x": 4200,
+      "y": 4250
+    },
+    {
+      "name": "Lake Town",
+      "x": 4930,
+      "y": 2800
+    },
+    {
+      "name": "Greenvale",
+      "x": 6950,
+      "y": 3950
+    },
+    {
+      "name": "Mirewatch",
+      "x": 7100,
+      "y": 2150
+    }
+  ]
+}

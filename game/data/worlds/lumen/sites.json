@@ -1,0 +1,1554 @@
+[
+ {
+  "id": "great_lantern",
+  "seed": 62450.0,
+  "type": "great_lantern",
+  "x": 4200.0,
+  "y": 4250.0
+ },
+ {
+  "id": "house_elder_246",
+  "props": {
+   "facing": "s",
+   "style": "elder"
+  },
+  "seed": 87219.0,
+  "type": "house",
+  "x": 4200.0,
+  "y": 4233.0
+ },
+ {
+  "id": "house_smithy_225",
+  "props": {
+   "facing": "s",
+   "style": "smithy"
+  },
+  "seed": 32004.0,
+  "type": "house",
+  "x": 4179.0,
+  "y": 4245.0
+ },
+ {
+  "id": "npc_smith_brann",
+  "props": {
+   "npc_id": "smith_brann",
+   "wander": 1.5
+  },
+  "seed": 84030.0,
+  "type": "npc",
+  "x": 4180.5,
+  "y": 4247.5
+ },
+ {
+  "id": "house_herbalist_267",
+  "props": {
+   "facing": "s",
+   "style": "herbalist"
+  },
+  "seed": 13821.0,
+  "type": "house",
+  "x": 4221.0,
+  "y": 4245.0
+ },
+ {
+  "id": "npc_herbalist_ivy",
+  "props": {
+   "npc_id": "herbalist_ivy",
+   "wander": 1.5
+  },
+  "seed": 68382.0,
+  "type": "npc",
+  "x": 4222.5,
+  "y": 4247.5
+ },
+ {
+  "id": "house_mapmaker_228",
+  "props": {
+   "facing": "s",
+   "style": "mapmaker"
+  },
+  "seed": 10846.0,
+  "type": "house",
+  "x": 4182.0,
+  "y": 4265.0
+ },
+ {
+  "id": "npc_mapmaker_wren",
+  "props": {
+   "npc_id": "mapmaker_wren",
+   "wander": 1.5
+  },
+  "seed": 67794.0,
+  "type": "npc",
+  "x": 4183.5,
+  "y": 4267.5
+ },
+ {
+  "id": "house_cottage_264",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 97156.0,
+  "type": "house",
+  "x": 4218.0,
+  "y": 4265.0
+ },
+ {
+  "id": "house_cottage_213",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 10275.0,
+  "type": "house",
+  "x": 4167.0,
+  "y": 4255.0
+ },
+ {
+  "id": "house_cottage_279",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 13921.0,
+  "type": "house",
+  "x": 4233.0,
+  "y": 4257.0
+ },
+ {
+  "id": "npc_elder_maren",
+  "props": {
+   "npc_id": "elder_maren",
+   "wander": 0.0
+  },
+  "seed": 27997.0,
+  "type": "npc",
+  "x": 4203.0,
+  "y": 4254.0
+ },
+ {
+  "id": "npc_child_pip",
+  "props": {
+   "npc_id": "child_pip",
+   "wander": 7.0
+  },
+  "seed": 99375.0,
+  "type": "npc",
+  "x": 4197.0,
+  "y": 4255.0
+ },
+ {
+  "id": "well",
+  "seed": 47696.0,
+  "type": "well",
+  "x": 4210.0,
+  "y": 4255.0
+ },
+ {
+  "id": "stall",
+  "seed": 52573.0,
+  "type": "stall",
+  "x": 4191.0,
+  "y": 4256.0
+ },
+ {
+  "seed": 2700.0,
+  "type": "bench",
+  "x": 4195.0,
+  "y": 4241.5
+ },
+ {
+  "seed": 95101.0,
+  "type": "bench",
+  "x": 4205.0,
+  "y": 4241.5
+ },
+ {
+  "seed": 86575.0,
+  "type": "lamp_post",
+  "x": 4192.0,
+  "y": 4230.0
+ },
+ {
+  "seed": 47709.0,
+  "type": "lamp_post",
+  "x": 4195.0,
+  "y": 4239.0
+ },
+ {
+  "seed": 71978.0,
+  "type": "lamp_post",
+  "x": 4192.0,
+  "y": 4243.0
+ },
+ {
+  "seed": 3295.0,
+  "type": "lamp_post",
+  "x": 4208.0,
+  "y": 4243.0
+ },
+ {
+  "seed": 36332.0,
+  "type": "lamp_post",
+  "x": 4193.0,
+  "y": 4258.5
+ },
+ {
+  "seed": 42220.0,
+  "type": "lamp_post",
+  "x": 4207.0,
+  "y": 4258.5
+ },
+ {
+  "seed": 9460.0,
+  "type": "crate",
+  "x": 4174.0,
+  "y": 4248.0
+ },
+ {
+  "seed": 75311.0,
+  "type": "crate",
+  "x": 4172.80000305176,
+  "y": 4249.39999389648
+ },
+ {
+  "seed": 40136.0,
+  "type": "crate",
+  "x": 4174.19999694824,
+  "y": 4250.39999389648
+ },
+ {
+  "seed": 95763.0,
+  "type": "barrel",
+  "x": 4184.0,
+  "y": 4248.5
+ },
+ {
+  "seed": 9261.0,
+  "type": "barrel",
+  "x": 4215.5,
+  "y": 4248.5
+ },
+ {
+  "seed": 15187.0,
+  "type": "barrel",
+  "x": 4188.0,
+  "y": 4257.5
+ },
+ {
+  "props": {
+   "dir": "h",
+   "len": 12.0
+  },
+  "seed": 81424.0,
+  "type": "fence",
+  "x": 4212.0,
+  "y": 4271.0
+ },
+ {
+  "props": {
+   "dir": "h",
+   "len": 10.0
+  },
+  "seed": 99109.0,
+  "type": "fence",
+  "x": 4162.0,
+  "y": 4261.0
+ },
+ {
+  "props": {
+   "dir": "h",
+   "len": 10.0
+  },
+  "seed": 69928.0,
+  "type": "fence",
+  "x": 4228.0,
+  "y": 4263.0
+ },
+ {
+  "id": "shard_01",
+  "seed": 75177.0,
+  "type": "shard",
+  "x": 4890.0,
+  "y": 2505.0
+ },
+ {
+  "id": "shrine_lantern_isle",
+  "props": {
+   "needs": "winter"
+  },
+  "seed": 8420.0,
+  "type": "shrine",
+  "x": 5353.0,
+  "y": 1962.0
+ },
+ {
+  "id": "chest_lantern_isle",
+  "props": {
+   "items": {
+    "frost_key": 1.0
+   },
+   "needs": "winter"
+  },
+  "seed": 45154.0,
+  "type": "chest",
+  "x": 5365.0,
+  "y": 1968.0
+ },
+ {
+  "id": "shard_09",
+  "props": {
+   "needs": "winter"
+  },
+  "seed": 55022.0,
+  "type": "shard",
+  "x": 5341.0,
+  "y": 1947.0
+ },
+ {
+  "id": "shard_10",
+  "props": {
+   "needs": "winter"
+  },
+  "seed": 83703.0,
+  "type": "shard",
+  "x": 4800.0,
+  "y": 1600.0
+ },
+ {
+  "id": "shard_11",
+  "props": {
+   "needs": "winter"
+  },
+  "seed": 6422.0,
+  "type": "shard",
+  "x": 5980.0,
+  "y": 1520.0
+ },
+ {
+  "id": "shard_12",
+  "props": {
+   "needs": "winter"
+  },
+  "seed": 5690.0,
+  "type": "shard",
+  "x": 5183.5,
+  "y": 532.5
+ },
+ {
+  "id": "shrine_willow_shore",
+  "seed": 39546.0,
+  "type": "shrine",
+  "x": 4960.0,
+  "y": 2519.0
+ },
+ {
+  "id": "sign_01",
+  "props": {
+   "text": "Willow Shore. The last lake that still holds its colour. Keep it, Keeper."
+  },
+  "seed": 64603.0,
+  "type": "sign",
+  "x": 4952.0,
+  "y": 2515.0
+ },
+ {
+  "id": "sign_05",
+  "props": {
+   "text": "Lantern Isle sleeps across the deep. When the lake turns to glass, walk to it."
+  },
+  "seed": 22014.0,
+  "type": "sign",
+  "x": 4924.0,
+  "y": 2493.0
+ },
+ {
+  "id": "npc_fisher_otto",
+  "props": {
+   "npc_id": "fisher_otto",
+   "wander": 0.0
+  },
+  "seed": 5955.0,
+  "type": "npc",
+  "x": 4925.0,
+  "y": 2488.0
+ },
+ {
+  "id": "shrine_hollow_wood",
+  "seed": 85994.0,
+  "type": "shrine",
+  "x": 1800.0,
+  "y": 5600.0
+ },
+ {
+  "id": "chest_hollow_wood",
+  "props": {
+   "items": {
+    "sunberry": 1.0,
+    "willow_leaf": 3.0
+   }
+  },
+  "seed": 25207.0,
+  "type": "chest",
+  "x": 900.0,
+  "y": 6600.0
+ },
+ {
+  "id": "shard_02",
+  "seed": 28890.0,
+  "type": "shard",
+  "x": 600.0,
+  "y": 5600.0
+ },
+ {
+  "id": "shard_03",
+  "seed": 86969.0,
+  "type": "shard",
+  "x": 2200.0,
+  "y": 6900.0
+ },
+ {
+  "id": "shrine_pine_rise",
+  "seed": 47128.0,
+  "type": "shrine",
+  "x": 2700.0,
+  "y": 1450.0
+ },
+ {
+  "id": "chest_pine_rise",
+  "props": {
+   "items": {
+    "ember_seed": 1.0,
+    "sunberry": 1.0
+   }
+  },
+  "seed": 48383.0,
+  "type": "chest",
+  "x": 1350.0,
+  "y": 1530.0
+ },
+ {
+  "id": "shard_04",
+  "seed": 39943.0,
+  "type": "shard",
+  "x": 3300.0,
+  "y": 700.0
+ },
+ {
+  "id": "sign_03",
+  "props": {
+   "text": "Nine stones stood here before the Fade. Count them, and mind the missing."
+  },
+  "seed": 34741.0,
+  "type": "sign",
+  "x": 2050.0,
+  "y": 2668.0
+ },
+ {
+  "id": "shard_05",
+  "seed": 56946.0,
+  "type": "shard",
+  "x": 2050.0,
+  "y": 2650.0
+ },
+ {
+  "id": "shrine_old_orchard",
+  "seed": 32832.0,
+  "type": "shrine",
+  "x": 6450.0,
+  "y": 3800.0
+ },
+ {
+  "id": "chest_old_orchard",
+  "props": {
+   "items": {
+    "sunberry": 3.0
+   }
+  },
+  "seed": 36787.0,
+  "type": "chest",
+  "x": 7600.0,
+  "y": 4800.0
+ },
+ {
+  "id": "shard_06",
+  "seed": 88453.0,
+  "type": "shard",
+  "x": 7300.0,
+  "y": 3300.0
+ },
+ {
+  "id": "shrine_mist_cove",
+  "seed": 55675.0,
+  "type": "shrine",
+  "x": 5520.0,
+  "y": 5800.0
+ },
+ {
+  "id": "chest_mist_cove",
+  "props": {
+   "items": {
+    "ember_seed": 1.0,
+    "willow_leaf": 2.0
+   }
+  },
+  "seed": 11171.0,
+  "type": "chest",
+  "x": 7200.0,
+  "y": 7250.0
+ },
+ {
+  "id": "shard_07",
+  "seed": 24439.0,
+  "type": "shard",
+  "x": 3900.0,
+  "y": 6400.0
+ },
+ {
+  "id": "shrine_reed_marsh",
+  "seed": 16841.0,
+  "type": "shrine",
+  "x": 7130.0,
+  "y": 2080.0
+ },
+ {
+  "id": "chest_reed_marsh",
+  "props": {
+   "items": {
+    "sunberry": 2.0
+   }
+  },
+  "seed": 27133.0,
+  "type": "chest",
+  "x": 7600.0,
+  "y": 900.0
+ },
+ {
+  "id": "shard_08",
+  "seed": 21000.0,
+  "type": "shard",
+  "x": 6700.0,
+  "y": 1300.0
+ },
+ {
+  "id": "sign_04",
+  "props": {
+   "text": "Reed Marsh. The Fade drank here first. Step soft; the water still remembers."
+  },
+  "seed": 5713.0,
+  "type": "sign",
+  "x": 6620.0,
+  "y": 2500.0
+ },
+ {
+  "id": "sign_ford",
+  "props": {
+   "text": "The Ford. Cross where the river runs thin and sings over stones."
+  },
+  "seed": 50366.0,
+  "type": "sign",
+  "x": 5203.0,
+  "y": 4123.0
+ },
+ {
+  "id": "dock_lake_town",
+  "props": {
+   "dir": "v",
+   "len": 20
+  },
+  "seed": 1,
+  "type": "dock",
+  "x": 4930.0,
+  "y": 2467.0
+ },
+ {
+  "id": "house_laketown_inn_-30",
+  "props": {
+   "facing": "s",
+   "style": "inn"
+  },
+  "seed": 85093,
+  "type": "house",
+  "x": 4900.0,
+  "y": 2525.0
+ },
+ {
+  "id": "house_laketown_cottage_-52",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 51644,
+  "type": "house",
+  "x": 4878.0,
+  "y": 2543.0
+ },
+ {
+  "id": "house_laketown_cottage_12",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 59205,
+  "type": "house",
+  "x": 4942.0,
+  "y": 2543.0
+ },
+ {
+  "seed": 64559,
+  "type": "lamp_post",
+  "x": 4934.0,
+  "y": 2511.0
+ },
+ {
+  "id": "house_greenvale_-30_-30",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 73832,
+  "type": "house",
+  "x": 6920.0,
+  "y": 3920.0
+ },
+ {
+  "id": "house_greenvale_25_-32",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 62692,
+  "type": "house",
+  "x": 6975.0,
+  "y": 3918.0
+ },
+ {
+  "id": "house_greenvale_-34_30",
+  "props": {
+   "facing": "s",
+   "style": "inn"
+  },
+  "seed": 84928,
+  "type": "house",
+  "x": 6916.0,
+  "y": 3980.0
+ },
+ {
+  "id": "house_greenvale_30_28",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 88835,
+  "type": "house",
+  "x": 6980.0,
+  "y": 3978.0
+ },
+ {
+  "id": "windmill_greenvale",
+  "seed": 51743,
+  "type": "windmill",
+  "x": 6810.0,
+  "y": 3860.0
+ },
+ {
+  "seed": 84230,
+  "type": "well",
+  "x": 6958.0,
+  "y": 3958.0
+ },
+ {
+  "props": {
+   "crop": "cabbage",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 37664,
+  "type": "field",
+  "x": 7020.0,
+  "y": 4010.0
+ },
+ {
+  "props": {
+   "crop": "wheat",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 1220,
+  "type": "field",
+  "x": 7050.0,
+  "y": 4010.0
+ },
+ {
+  "props": {
+   "crop": "wheat",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 94716,
+  "type": "field",
+  "x": 7080.0,
+  "y": 4010.0
+ },
+ {
+  "props": {
+   "crop": "wheat",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 24893,
+  "type": "field",
+  "x": 7020.0,
+  "y": 4032.0
+ },
+ {
+  "props": {
+   "crop": "wheat",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 20942,
+  "type": "field",
+  "x": 7050.0,
+  "y": 4032.0
+ },
+ {
+  "props": {
+   "crop": "cabbage",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 16054,
+  "type": "field",
+  "x": 7080.0,
+  "y": 4032.0
+ },
+ {
+  "props": {
+   "crop": "wheat",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 65257,
+  "type": "field",
+  "x": 7020.0,
+  "y": 4054.0
+ },
+ {
+  "props": {
+   "crop": "cabbage",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 96598,
+  "type": "field",
+  "x": 7050.0,
+  "y": 4054.0
+ },
+ {
+  "props": {
+   "crop": "wheat",
+   "h": 16,
+   "w": 24
+  },
+  "seed": 68186,
+  "type": "field",
+  "x": 7080.0,
+  "y": 4054.0
+ },
+ {
+  "props": {
+   "dir": "h",
+   "len": 90
+  },
+  "seed": 37472,
+  "type": "fence",
+  "x": 7016.0,
+  "y": 4004.0
+ },
+ {
+  "id": "house_mirewatch_-22",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 2925,
+  "type": "house",
+  "x": 7078.0,
+  "y": 2124.0
+ },
+ {
+  "id": "house_mirewatch_24",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 23014,
+  "type": "house",
+  "x": 7124.0,
+  "y": 2130.0
+ },
+ {
+  "id": "house_mirewatch_-18",
+  "props": {
+   "facing": "s",
+   "style": "cottage"
+  },
+  "seed": 23155,
+  "type": "house",
+  "x": 7082.0,
+  "y": 2180.0
+ },
+ {
+  "seed": 43489,
+  "type": "boulder",
+  "x": 2061.0,
+  "y": 2650.0
+ },
+ {
+  "seed": 38273,
+  "type": "boulder",
+  "x": 2058.5,
+  "y": 2657.0
+ },
+ {
+  "seed": 15873,
+  "type": "boulder",
+  "x": 2052.0,
+  "y": 2661.0
+ },
+ {
+  "seed": 85101,
+  "type": "boulder",
+  "x": 2044.5,
+  "y": 2659.5
+ },
+ {
+  "seed": 8399,
+  "type": "boulder",
+  "x": 2039.5,
+  "y": 2646.0
+ },
+ {
+  "seed": 91201,
+  "type": "boulder",
+  "x": 2044.5,
+  "y": 2640.5
+ },
+ {
+  "seed": 92879,
+  "type": "boulder",
+  "x": 2052.0,
+  "y": 2639.0
+ },
+ {
+  "seed": 14867,
+  "type": "boulder",
+  "x": 2058.5,
+  "y": 2643.0
+ },
+ {
+  "seed": 82101,
+  "type": "boulder",
+  "x": 1034.0,
+  "y": 2800.0
+ },
+ {
+  "seed": 50713,
+  "type": "boulder",
+  "x": 1032.5,
+  "y": 2809.5
+ },
+ {
+  "seed": 86333,
+  "type": "boulder",
+  "x": 1028.5,
+  "y": 2818.5
+ },
+ {
+  "seed": 59388,
+  "type": "boulder",
+  "x": 1022.5,
+  "y": 2825.5
+ },
+ {
+  "seed": 53468,
+  "type": "boulder",
+  "x": 1014.0,
+  "y": 2831.0
+ },
+ {
+  "seed": 76991,
+  "type": "boulder",
+  "x": 1005.0,
+  "y": 2833.5
+ },
+ {
+  "seed": 65717,
+  "type": "boulder",
+  "x": 995.0,
+  "y": 2833.5
+ },
+ {
+  "seed": 71878,
+  "type": "boulder",
+  "x": 986.0,
+  "y": 2831.0
+ },
+ {
+  "seed": 54761,
+  "type": "boulder",
+  "x": 977.5,
+  "y": 2825.5
+ },
+ {
+  "seed": 29092,
+  "type": "boulder",
+  "x": 971.5,
+  "y": 2818.5
+ },
+ {
+  "seed": 74812,
+  "type": "boulder",
+  "x": 967.5,
+  "y": 2809.5
+ },
+ {
+  "seed": 71665,
+  "type": "boulder",
+  "x": 966.0,
+  "y": 2800.0
+ },
+ {
+  "seed": 13937,
+  "type": "boulder",
+  "x": 967.5,
+  "y": 2790.5
+ },
+ {
+  "seed": 11091,
+  "type": "boulder",
+  "x": 971.5,
+  "y": 2781.5
+ },
+ {
+  "seed": 78275,
+  "type": "boulder",
+  "x": 977.5,
+  "y": 2774.5
+ },
+ {
+  "seed": 97224,
+  "type": "boulder",
+  "x": 986.0,
+  "y": 2769.0
+ },
+ {
+  "seed": 5979,
+  "type": "boulder",
+  "x": 995.0,
+  "y": 2766.5
+ },
+ {
+  "seed": 69568,
+  "type": "boulder",
+  "x": 1005.0,
+  "y": 2766.5
+ },
+ {
+  "seed": 99466,
+  "type": "boulder",
+  "x": 1014.0,
+  "y": 2769.0
+ },
+ {
+  "seed": 49426,
+  "type": "boulder",
+  "x": 1022.5,
+  "y": 2774.5
+ },
+ {
+  "seed": 14968,
+  "type": "boulder",
+  "x": 1028.5,
+  "y": 2781.5
+ },
+ {
+  "seed": 31809,
+  "type": "boulder",
+  "x": 1032.5,
+  "y": 2790.5
+ },
+ {
+  "seed": 5735,
+  "type": "boulder",
+  "x": 1016.0,
+  "y": 2800.0
+ },
+ {
+  "seed": 99649,
+  "type": "boulder",
+  "x": 1013.0,
+  "y": 2809.5
+ },
+ {
+  "seed": 21915,
+  "type": "boulder",
+  "x": 1005.0,
+  "y": 2815.0
+ },
+ {
+  "seed": 54293,
+  "type": "boulder",
+  "x": 995.0,
+  "y": 2815.0
+ },
+ {
+  "seed": 69495,
+  "type": "boulder",
+  "x": 987.0,
+  "y": 2809.5
+ },
+ {
+  "seed": 74165,
+  "type": "boulder",
+  "x": 984.0,
+  "y": 2800.0
+ },
+ {
+  "seed": 82621,
+  "type": "boulder",
+  "x": 987.0,
+  "y": 2790.5
+ },
+ {
+  "seed": 33189,
+  "type": "boulder",
+  "x": 995.0,
+  "y": 2785.0
+ },
+ {
+  "seed": 24032,
+  "type": "boulder",
+  "x": 1005.0,
+  "y": 2785.0
+ },
+ {
+  "seed": 44959,
+  "type": "boulder",
+  "x": 1013.0,
+  "y": 2790.5
+ },
+ {
+  "seed": 71923,
+  "type": "boulder",
+  "x": 1126.0,
+  "y": 4600.0
+ },
+ {
+  "seed": 69487,
+  "type": "boulder",
+  "x": 1124.0,
+  "y": 4610.0
+ },
+ {
+  "seed": 38859,
+  "type": "boulder",
+  "x": 1118.5,
+  "y": 4618.5
+ },
+ {
+  "seed": 87085,
+  "type": "boulder",
+  "x": 1110.0,
+  "y": 4624.0
+ },
+ {
+  "seed": 46336,
+  "type": "boulder",
+  "x": 1100.0,
+  "y": 4626.0
+ },
+ {
+  "seed": 12948,
+  "type": "boulder",
+  "x": 1090.0,
+  "y": 4624.0
+ },
+ {
+  "seed": 5347,
+  "type": "boulder",
+  "x": 1081.5,
+  "y": 4618.5
+ },
+ {
+  "seed": 17844,
+  "type": "boulder",
+  "x": 1076.0,
+  "y": 4610.0
+ },
+ {
+  "seed": 32972,
+  "type": "boulder",
+  "x": 1074.0,
+  "y": 4600.0
+ },
+ {
+  "seed": 27607,
+  "type": "boulder",
+  "x": 1076.0,
+  "y": 4590.0
+ },
+ {
+  "seed": 44246,
+  "type": "boulder",
+  "x": 1081.5,
+  "y": 4581.5
+ },
+ {
+  "seed": 75079,
+  "type": "boulder",
+  "x": 1090.0,
+  "y": 4576.0
+ },
+ {
+  "seed": 63901,
+  "type": "boulder",
+  "x": 1110.0,
+  "y": 4576.0
+ },
+ {
+  "seed": 72379,
+  "type": "boulder",
+  "x": 1118.5,
+  "y": 4581.5
+ },
+ {
+  "seed": 70422,
+  "type": "boulder",
+  "x": 1124.0,
+  "y": 4590.0
+ },
+ {
+  "seed": 33834,
+  "type": "boulder",
+  "x": 7322.0,
+  "y": 7400.0
+ },
+ {
+  "seed": 98664,
+  "type": "boulder",
+  "x": 7320.0,
+  "y": 7409.5
+ },
+ {
+  "seed": 78849,
+  "type": "boulder",
+  "x": 7313.5,
+  "y": 7417.0
+ },
+ {
+  "seed": 63302,
+  "type": "boulder",
+  "x": 7295.0,
+  "y": 7421.5
+ },
+ {
+  "seed": 67990,
+  "type": "boulder",
+  "x": 7286.5,
+  "y": 7417.0
+ },
+ {
+  "seed": 51600,
+  "type": "boulder",
+  "x": 7280.0,
+  "y": 7409.5
+ },
+ {
+  "seed": 24615,
+  "type": "boulder",
+  "x": 7278.0,
+  "y": 7400.0
+ },
+ {
+  "seed": 43254,
+  "type": "boulder",
+  "x": 7280.0,
+  "y": 7390.5
+ },
+ {
+  "seed": 55466,
+  "type": "boulder",
+  "x": 7286.5,
+  "y": 7383.0
+ },
+ {
+  "seed": 15426,
+  "type": "boulder",
+  "x": 7295.0,
+  "y": 7378.5
+ },
+ {
+  "seed": 19205,
+  "type": "boulder",
+  "x": 7305.0,
+  "y": 7378.5
+ },
+ {
+  "seed": 86937,
+  "type": "boulder",
+  "x": 7313.5,
+  "y": 7383.0
+ },
+ {
+  "seed": 14626,
+  "type": "boulder",
+  "x": 7320.0,
+  "y": 7390.5
+ },
+ {
+  "seed": 70389,
+  "type": "boulder",
+  "x": 1305.5,
+  "y": 1607.0
+ },
+ {
+  "seed": 79120,
+  "type": "boulder",
+  "x": 1298.0,
+  "y": 1609.0
+ },
+ {
+  "seed": 59485,
+  "type": "boulder",
+  "x": 1292.0,
+  "y": 1604.0
+ },
+ {
+  "seed": 88625,
+  "type": "boulder",
+  "x": 1292.0,
+  "y": 1596.0
+ },
+ {
+  "seed": 1087,
+  "type": "boulder",
+  "x": 1298.0,
+  "y": 1591.0
+ },
+ {
+  "seed": 60708,
+  "type": "boulder",
+  "x": 1305.5,
+  "y": 1593.0
+ },
+ {
+  "seed": 63873,
+  "type": "flowers",
+  "x": 4646.0,
+  "y": 7000.0
+ },
+ {
+  "seed": 39827,
+  "type": "flowers",
+  "x": 4644.5,
+  "y": 7012.0
+ },
+ {
+  "seed": 32951,
+  "type": "flowers",
+  "x": 4640.0,
+  "y": 7023.0
+ },
+ {
+  "seed": 59368,
+  "type": "flowers",
+  "x": 4632.5,
+  "y": 7032.5
+ },
+ {
+  "seed": 7075,
+  "type": "flowers",
+  "x": 4623.0,
+  "y": 7040.0
+ },
+ {
+  "seed": 82130,
+  "type": "flowers",
+  "x": 4612.0,
+  "y": 7044.5
+ },
+ {
+  "seed": 99490,
+  "type": "flowers",
+  "x": 4600.0,
+  "y": 7046.0
+ },
+ {
+  "seed": 54976,
+  "type": "flowers",
+  "x": 4588.0,
+  "y": 7044.5
+ },
+ {
+  "seed": 58850,
+  "type": "flowers",
+  "x": 4577.0,
+  "y": 7040.0
+ },
+ {
+  "seed": 53803,
+  "type": "flowers",
+  "x": 4567.5,
+  "y": 7032.5
+ },
+ {
+  "seed": 15841,
+  "type": "flowers",
+  "x": 4560.0,
+  "y": 7023.0
+ },
+ {
+  "seed": 17928,
+  "type": "flowers",
+  "x": 4555.5,
+  "y": 7012.0
+ },
+ {
+  "seed": 15596,
+  "type": "flowers",
+  "x": 4554.0,
+  "y": 7000.0
+ },
+ {
+  "seed": 66298,
+  "type": "flowers",
+  "x": 4555.5,
+  "y": 6988.0
+ },
+ {
+  "seed": 12537,
+  "type": "flowers",
+  "x": 4560.0,
+  "y": 6977.0
+ },
+ {
+  "seed": 20076,
+  "type": "flowers",
+  "x": 4567.5,
+  "y": 6967.5
+ },
+ {
+  "seed": 41619,
+  "type": "flowers",
+  "x": 4577.0,
+  "y": 6960.0
+ },
+ {
+  "seed": 84282,
+  "type": "flowers",
+  "x": 4588.0,
+  "y": 6955.5
+ },
+ {
+  "seed": 28505,
+  "type": "flowers",
+  "x": 4600.0,
+  "y": 6954.0
+ },
+ {
+  "seed": 64355,
+  "type": "flowers",
+  "x": 4612.0,
+  "y": 6955.5
+ },
+ {
+  "seed": 3572,
+  "type": "flowers",
+  "x": 4623.0,
+  "y": 6960.0
+ },
+ {
+  "seed": 36232,
+  "type": "flowers",
+  "x": 4632.5,
+  "y": 6967.5
+ },
+ {
+  "seed": 34596,
+  "type": "flowers",
+  "x": 4640.0,
+  "y": 6977.0
+ },
+ {
+  "seed": 22865,
+  "type": "flowers",
+  "x": 4644.5,
+  "y": 6988.0
+ },
+ {
+  "id": "shrine_emberhold",
+  "seed": 47530,
+  "type": "shrine",
+  "x": 4216.0,
+  "y": 4172.0
+ },
+ {
+  "id": "shrine_old_kingdom",
+  "seed": 28224,
+  "type": "shrine",
+  "x": 1500.0,
+  "y": 3220.0
+ },
+ {
+  "id": "shrine_citadel",
+  "seed": 28173,
+  "type": "shrine",
+  "x": 1180.0,
+  "y": 4480.0
+ },
+ {
+  "id": "shrine_frostpeak",
+  "seed": 67401,
+  "type": "shrine",
+  "x": 3080.0,
+  "y": 420.0
+ },
+ {
+  "id": "shrine_elder_grove",
+  "seed": 22710,
+  "type": "shrine",
+  "x": 4578.0,
+  "y": 6720.0
+ },
+ {
+  "id": "shrine_wilds_east",
+  "seed": 18186,
+  "type": "shrine",
+  "x": 6350.0,
+  "y": 6460.0
+ },
+ {
+  "id": "shrine_whispering_south",
+  "seed": 26090,
+  "type": "shrine",
+  "x": 1120.0,
+  "y": 7060.0
+ },
+ {
+  "id": "shrine_greenvale",
+  "seed": 63798,
+  "type": "shrine",
+  "x": 6940.0,
+  "y": 4010.0
+ },
+ {
+  "id": "shrine_lake_east",
+  "seed": 21211,
+  "type": "shrine",
+  "x": 6150.0,
+  "y": 2900.0
+ },
+ {
+  "props": {
+   "text": "West: Old Kingdom. South-west: Whispering Woods. East: Emberhold."
+  },
+  "seed": 13589,
+  "type": "signpost",
+  "x": 3011.0,
+  "y": 4003.0
+ },
+ {
+  "props": {
+   "text": "North: Willow Lake and Lake Town. Emberhold behind you."
+  },
+  "seed": 82256,
+  "type": "signpost",
+  "x": 4218.0,
+  "y": 4166.0
+ },
+ {
+  "props": {
+   "text": "South: the Southern Wilds. The cliffs fall away at Misty Falls."
+  },
+  "seed": 3814,
+  "type": "signpost",
+  "x": 4338.0,
+  "y": 5306.0
+ },
+ {
+  "props": {
+   "text": "North: Ashen Ridge and Frostpeak Pass. South: the Ancient Citadel."
+  },
+  "seed": 90631,
+  "type": "signpost",
+  "x": 1455.0,
+  "y": 3159.0
+ },
+ {
+  "props": {
+   "text": "Greenvale. North: Mirewatch and the Sunken Marsh."
+  },
+  "seed": 24938,
+  "type": "signpost",
+  "x": 6958.0,
+  "y": 3996.0
+ },
+ {
+  "id": "bridge_5905_2858",
+  "props": {
+   "dir": "h",
+   "len": 29
+  },
+  "seed": 32538,
+  "type": "bridge",
+  "x": 5890.0,
+  "y": 2858.0
+ },
+ {
+  "id": "bridge_6564_2668",
+  "props": {
+   "dir": "h",
+   "len": 43
+  },
+  "seed": 43975,
+  "type": "bridge",
+  "x": 6542.0,
+  "y": 2668.5
+ },
+ {
+  "id": "bridge_7140_2900",
+  "props": {
+   "dir": "v",
+   "len": 29
+  },
+  "seed": 74593,
+  "type": "bridge",
+  "x": 7141.0,
+  "y": 2884.0
+ },
+ {
+  "id": "bridge_7324_1181",
+  "props": {
+   "dir": "v",
+   "len": 57
+  },
+  "seed": 20701,
+  "type": "bridge",
+  "x": 7324.5,
+  "y": 1153.0
+ },
+ {
+  "id": "bridge_6907_6978",
+  "props": {
+   "dir": "v",
+   "len": 63
+  },
+  "seed": 9112,
+  "type": "bridge",
+  "x": 6908.0,
+  "y": 6944.5
+ }
+]

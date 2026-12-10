@@ -1,0 +1,15 @@
+{
+  "name": "Terrain Lab",
+  "regions": {
+    "1": "Lab Lake",
+    "2": "Lab River"
+  },
+  "size_m": [
+    500,
+    500
+  ],
+  "spawn_m": [
+    130,
+    150
+  ]
+}

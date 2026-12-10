@@ -1,0 +1,151 @@
+[
+ {
+  "type": "tree_willow",
+  "x": 7,
+  "y": 19,
+  "seed": 0
+ },
+ {
+  "type": "tree_oak",
+  "x": 20,
+  "y": 19,
+  "seed": 0
+ },
+ {
+  "type": "tree_pine",
+  "x": 32,
+  "y": 19,
+  "seed": 0
+ },
+ {
+  "type": "tree_oak",
+  "x": 46,
+  "y": 19,
+  "seed": 1
+ },
+ {
+  "type": "tree_willow",
+  "x": 59,
+  "y": 19,
+  "seed": 1
+ },
+ {
+  "type": "tree_pine",
+  "x": 72,
+  "y": 19,
+  "seed": 1
+ },
+ {
+  "type": "bush",
+  "x": 84,
+  "y": 8,
+  "seed": 2
+ },
+ {
+  "type": "bush",
+  "x": 88,
+  "y": 8,
+  "seed": 2,
+  "props": {
+   "berries": true
+  }
+ },
+ {
+  "type": "rock",
+  "x": 92,
+  "y": 8,
+  "seed": 2
+ },
+ {
+  "type": "boulder",
+  "x": 97,
+  "y": 8,
+  "seed": 2
+ },
+ {
+  "type": "stump",
+  "x": 102,
+  "y": 8,
+  "seed": 2
+ },
+ {
+  "type": "reeds",
+  "x": 106,
+  "y": 8,
+  "seed": 2
+ },
+ {
+  "type": "grass_tuft",
+  "x": 110,
+  "y": 8,
+  "seed": 2
+ },
+ {
+  "type": "flowers",
+  "x": 114,
+  "y": 8,
+  "seed": 2
+ },
+ {
+  "type": "shrine",
+  "x": 86,
+  "y": 18,
+  "seed": 0,
+  "id": "shrine_dev"
+ },
+ {
+  "type": "shard",
+  "x": 91,
+  "y": 18,
+  "seed": 0,
+  "id": "shard_dev"
+ },
+ {
+  "type": "chest",
+  "x": 96,
+  "y": 18,
+  "seed": 0,
+  "id": "chest_dev",
+  "props": {
+   "items": {
+    "sunberry": 2
+   }
+  }
+ },
+ {
+  "type": "sign",
+  "x": 101,
+  "y": 18,
+  "seed": 0,
+  "props": {
+   "text": "Welcome to the object garden."
+  }
+ },
+ {
+  "type": "sign",
+  "x": 105,
+  "y": 18,
+  "seed": 1,
+  "props": {
+   "text": "This way."
+  }
+ },
+ {
+  "type": "bush",
+  "x": 109,
+  "y": 18,
+  "seed": 5
+ },
+ {
+  "type": "rock",
+  "x": 113,
+  "y": 18,
+  "seed": 4
+ },
+ {
+  "type": "flowers",
+  "x": 116,
+  "y": 18,
+  "seed": 3
+ }
+]

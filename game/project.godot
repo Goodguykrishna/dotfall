@@ -1,0 +1,59 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="Dotfall"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7")
+
+[autoload]
+
+Events="*res://scripts/core/events.gd"
+ItemDB="*res://scripts/core/item_db.gd"
+AbilityDB="*res://scripts/core/ability_db.gd"
+GameState="*res://scripts/core/game_state.gd"
+Quests="*res://scripts/core/quests.gd"
+Dialogue="*res://scripts/core/dialogue.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=3
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+common/physics_ticks_per_second=120
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+[shader_globals]
+
+season={
+"type": "float",
+"value": 0.0
+}
+wind={
+"type": "float",
+"value": 0.6
+}
+player_world={
+"type": "vec2",
+"value": Vector2(0, 0)
+}
+screen_dots={
+"type": "vec2",
+"value": Vector2(320, 180)
+}
+cam_origin={
+"type": "vec2",
+"value": Vector2(0, 0)
+}
